@@ -1,0 +1,5 @@
+/* Remove default styles that might conflict */
+#app {
+  /* height: 100vh; */
+  /* text-align: center; */
+}
